@@ -1,26 +1,25 @@
 {
- "updated": "2026-11-28T17:38Z",
- "asof": "2026-11-27",
+ "updated": "2026-11-29T17:38Z",
+ "asof": "2026-11-28",
  "window": [
-  "2026-11-21T00:00Z",
-  "2026-11-28T00:00Z"
+  "2026-11-22T00:00Z",
+  "2026-11-29T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 6,
- "downloads_7d": 27,
+ "downloads_24h": 1,
+ "downloads_7d": 26,
  "listeners_7d": 17,
  "countries_7d": {
   "US": 14,
-  "GB": 7,
-  "CO": 5,
-  "CA": 1
+  "GB": 8,
+  "CO": 4
  },
  "bots_7d": {},
  "episodes": [
   {
    "date": "2026-11-27",
    "title": "Houthis strike Jeddah, Jazan; US group signs for Lukoil abroad | 27 Nov",
-   "downloads_24h": 2,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
@@ -50,7 +49,7 @@
   {
    "date": "2026-11-20",
    "title": "War cost 2.8bn barrels; EU delays methane rules | 20 Nov",
-   "downloads_24h": 0,
+   "downloads_24h": 1,
    "downloads_7d": 4
   },
   {
@@ -80,13 +79,13 @@
   {
    "date": "2026-11-13",
    "title": "Trump says US needs no deal; US distillates up 4.1m bbl | 13 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
    "date": "2026-11-12",
    "title": "Gulf products stuck at 35%; Orlen cancels Qatar LNG deal | 12 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -98,13 +97,13 @@
   {
    "date": "2026-11-10",
    "title": "Qatar takes Iran offer to US; Saudi bypass pipeline hit | 10 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
    "date": "2026-11-09",
    "title": "Iraq claims Hormuz lane deal; Sixth Russian refinery hit | 9 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 5
   },
   {
@@ -117,7 +116,7 @@
    "date": "2026-11-05",
    "title": "Oil crashes 9% after midterms; Fire halts Visund gas output | 5 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-11-04",

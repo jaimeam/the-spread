@@ -469,6 +469,18 @@
     "GB": 1,
     "US": 4
    }
+  },
+  "2026-11-28": {
+   "downloads": 1,
+   "episodes": {
+    "2026-11-20": 1
+   },
+   "apps": {
+    "Web browser": 1
+   },
+   "countries": {
+    "GB": 1
+   }
   }
  }
 }
