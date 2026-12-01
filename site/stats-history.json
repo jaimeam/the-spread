@@ -499,6 +499,18 @@
     "GB": 1,
     "US": 4
    }
+  },
+  "2026-11-30": {
+   "downloads": 1,
+   "episodes": {
+    "2026-11-30": 1
+   },
+   "apps": {
+    "Apple Podcasts": 1
+   },
+   "countries": {
+    "CO": 1
+   }
   }
  }
 }
