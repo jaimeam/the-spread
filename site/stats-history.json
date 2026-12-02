@@ -511,6 +511,18 @@
    "countries": {
     "CO": 1
    }
+  },
+  "2026-12-01": {
+   "downloads": 1,
+   "episodes": {
+    "2026-12-01": 1
+   },
+   "apps": {
+    "Apple Podcasts": 1
+   },
+   "countries": {
+    "CO": 1
+   }
   }
  }
 }
