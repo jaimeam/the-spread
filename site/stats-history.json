@@ -539,6 +539,22 @@
     "CO": 1,
     "US": 3
    }
+  },
+  "2026-12-03": {
+   "downloads": 3,
+   "episodes": {
+    "2026-11-16": 1,
+    "2026-12-01": 1,
+    "2026-12-02": 1
+   },
+   "apps": {
+    "AxinetSources/1.0 (+https://axinet.ai)": 2,
+    "Web browser": 1
+   },
+   "countries": {
+    "GB": 1,
+    "US": 2
+   }
   }
  }
 }
