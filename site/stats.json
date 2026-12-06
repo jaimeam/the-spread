@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T17:38Z",
- "asof": "2026-12-04",
+ "updated": "2026-12-06T17:38Z",
+ "asof": "2026-12-05",
  "window": [
-  "2026-11-28T00:00Z",
-  "2026-12-05T00:00Z"
+  "2026-11-29T00:00Z",
+  "2026-12-06T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 6,
+ "downloads_24h": 1,
  "downloads_7d": 21,
- "listeners_7d": 11,
+ "listeners_7d": 12,
  "countries_7d": {
   "US": 13,
   "CO": 5,
@@ -19,13 +19,13 @@
   {
    "date": "2026-12-04",
    "title": "Gulf exports hold above 80%; WTI arb to Europe reopens | 4 Dec",
-   "downloads_24h": 3,
+   "downloads_24h": 0,
    "downloads_7d": 3
   },
   {
    "date": "2026-12-03",
    "title": "Projectile hits LNG carrier; Crude stocks rise 3.3m bbl | 3 Dec",
-   "downloads_24h": 2,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
@@ -80,7 +80,7 @@
    "date": "2026-11-20",
    "title": "War cost 2.8bn barrels; EU delays methane rules | 20 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-19",
@@ -103,8 +103,8 @@
   {
    "date": "2026-11-16",
    "title": "IEA flags first war surplus; Two mine hits claimed | 16 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_24h": 1,
+   "downloads_7d": 2
   },
   {
    "date": "2026-11-13",
@@ -121,7 +121,7 @@
   {
    "date": "2026-11-11",
    "title": "Russia loses 30% of refining; Peace bets sink Brent sub-$90 | 11 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -224,7 +224,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 152,
+  "monthly_downloads": 138,
   "weekly_avg_downloads": 31
  }
 }
