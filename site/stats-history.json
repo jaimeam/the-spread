@@ -589,6 +589,19 @@
    "episodes": {},
    "apps": {},
    "countries": {}
+  },
+  "2026-12-07": {
+   "downloads": 2,
+   "episodes": {
+    "2026-12-07": 2
+   },
+   "apps": {
+    "Apple Podcasts": 2
+   },
+   "countries": {
+    "CO": 1,
+    "US": 1
+   }
   }
  }
 }
