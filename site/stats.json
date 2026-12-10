@@ -1,46 +1,53 @@
 {
- "updated": "2026-12-09T17:37Z",
- "asof": "2026-12-08",
+ "updated": "2026-12-10T17:37Z",
+ "asof": "2026-12-09",
  "window": [
-  "2026-12-02T00:00Z",
-  "2026-12-09T00:00Z"
+  "2026-12-03T00:00Z",
+  "2026-12-10T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 10,
- "downloads_7d": 26,
- "listeners_7d": 20,
+ "downloads_24h": 11,
+ "downloads_7d": 33,
+ "listeners_7d": 25,
  "countries_7d": {
-  "US": 13,
-  "GB": 6,
+  "US": 18,
+  "GB": 7,
   "CO": 5,
   "JP": 1,
-  "MX": 1
+  "MX": 1,
+  "TR": 1
  },
  "bots_7d": {},
  "episodes": [
   {
-   "date": "2026-12-09",
-   "title": "Brent dips below $90; China imports top 50m tonnes | 9 Dec",
+   "date": "2026-12-10",
+   "title": "US diesel stocks up 5.9m bbl; Houthi strike hits Riyadh | 10 Dec",
    "downloads_24h": 0,
    "downloads_7d": 0
   },
   {
+   "date": "2026-12-09",
+   "title": "Brent dips below $90; China imports top 50m tonnes | 9 Dec",
+   "downloads_24h": 5,
+   "downloads_7d": 5
+  },
+  {
    "date": "2026-12-08",
    "title": "Qatar LNG fix slips to 2029; Tatneft joins fuel-sale caps | 8 Dec",
-   "downloads_24h": 4,
+   "downloads_24h": 0,
    "downloads_7d": 4
   },
   {
    "date": "2026-12-07",
    "title": "Tanker hit east of Fujairah; Curbs eyed on fuel to Russia | 7 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_24h": 1,
+   "downloads_7d": 3
   },
   {
    "date": "2026-12-04",
    "title": "Gulf exports hold above 80%; WTI arb to Europe reopens | 4 Dec",
-   "downloads_24h": 3,
-   "downloads_7d": 6
+   "downloads_24h": 1,
+   "downloads_7d": 7
   },
   {
    "date": "2026-12-03",
@@ -51,19 +58,19 @@
   {
    "date": "2026-12-02",
    "title": "Iran threatens Gulf pipelines; Europe outbids Asia for LNG | 2 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 3
+   "downloads_24h": 1,
+   "downloads_7d": 2
   },
   {
    "date": "2026-12-01",
    "title": "Baghdad weighs quitting OPEC; US sinks Iranian mine drone | 1 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-30",
    "title": "Blockade runner disabled; Russia's refinery runs slump | 30 Nov",
-   "downloads_24h": 0,
+   "downloads_24h": 1,
    "downloads_7d": 1
   },
   {
@@ -75,7 +82,7 @@
   {
    "date": "2026-11-26",
    "title": "Drones downed over Ras Tanura; Record 75% of LR2s haul crude | 26 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -117,19 +124,19 @@
   {
    "date": "2026-11-17",
    "title": "UKMTO logs two Hormuz attacks; Houthis close in on Aden | 17 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-16",
    "title": "IEA flags first war surplus; Two mine hits claimed | 16 Nov",
    "downloads_24h": 1,
-   "downloads_7d": 3
+   "downloads_7d": 4
   },
   {
    "date": "2026-11-13",
    "title": "Trump says US needs no deal; US distillates up 4.1m bbl | 13 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -244,7 +251,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 135,
-  "weekly_avg_downloads": 28
+  "monthly_downloads": 140,
+  "weekly_avg_downloads": 27
  }
 }
