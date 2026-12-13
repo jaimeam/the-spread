@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-12T17:37Z",
- "asof": "2026-12-11",
+ "updated": "2026-12-13T17:37Z",
+ "asof": "2026-12-12",
  "window": [
-  "2026-12-05T00:00Z",
-  "2026-12-12T00:00Z"
+  "2026-12-06T00:00Z",
+  "2026-12-13T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 7,
- "downloads_7d": 38,
- "listeners_7d": 30,
+ "downloads_24h": 3,
+ "downloads_7d": 40,
+ "listeners_7d": 31,
  "countries_7d": {
-  "US": 24,
-  "GB": 6,
+  "US": 27,
   "CO": 5,
+  "GB": 5,
   "JP": 1,
   "MX": 1,
   "TR": 1
@@ -22,8 +22,8 @@
   {
    "date": "2026-12-11",
    "title": "Owners shun Hormuz STS zones; Arab Light $8 under Dubai | 11 Dec",
-   "downloads_24h": 6,
-   "downloads_7d": 6
+   "downloads_24h": 1,
+   "downloads_7d": 7
   },
   {
    "date": "2026-12-10",
@@ -70,7 +70,7 @@
   {
    "date": "2026-12-01",
    "title": "Baghdad weighs quitting OPEC; US sinks Iranian mine drone | 1 Dec",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -100,8 +100,8 @@
   {
    "date": "2026-11-24",
    "title": "Libya loses 350,000 b/d; Cold forecast lifts TTF 8.6% | 24 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-23",
@@ -137,13 +137,13 @@
    "date": "2026-11-16",
    "title": "IEA flags first war surplus; Two mine hits claimed | 16 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 3
+   "downloads_7d": 2
   },
   {
    "date": "2026-11-13",
    "title": "Trump says US needs no deal; US distillates up 4.1m bbl | 13 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_24h": 1,
+   "downloads_7d": 2
   },
   {
    "date": "2026-11-12",
@@ -257,7 +257,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 123,
+  "monthly_downloads": 109,
   "weekly_avg_downloads": 26
  }
 }
