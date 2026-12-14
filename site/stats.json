@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T17:37Z",
- "asof": "2026-12-12",
+ "updated": "2026-12-14T17:37Z",
+ "asof": "2026-12-13",
  "window": [
-  "2026-12-06T00:00Z",
-  "2026-12-13T00:00Z"
+  "2026-12-07T00:00Z",
+  "2026-12-14T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 3,
- "downloads_7d": 40,
- "listeners_7d": 31,
+ "downloads_24h": 2,
+ "downloads_7d": 42,
+ "listeners_7d": 33,
  "countries_7d": {
-  "US": 27,
+  "US": 29,
   "CO": 5,
   "GB": 5,
   "JP": 1,
@@ -20,10 +20,16 @@
  "bots_7d": {},
  "episodes": [
   {
+   "date": "2026-12-14",
+   "title": "Iran claims five mine hits; Oil sinks 7% to August low | 14 Dec",
+   "downloads_24h": 0,
+   "downloads_7d": 0
+  },
+  {
    "date": "2026-12-11",
    "title": "Owners shun Hormuz STS zones; Arab Light $8 under Dubai | 11 Dec",
-   "downloads_24h": 1,
-   "downloads_7d": 7
+   "downloads_24h": 2,
+   "downloads_7d": 9
   },
   {
    "date": "2026-12-10",
@@ -100,7 +106,7 @@
   {
    "date": "2026-11-24",
    "title": "Libya loses 350,000 b/d; Cold forecast lifts TTF 8.6% | 24 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -142,7 +148,7 @@
   {
    "date": "2026-11-13",
    "title": "Trump says US needs no deal; US distillates up 4.1m bbl | 13 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
@@ -257,7 +263,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 109,
+  "monthly_downloads": 107,
   "weekly_avg_downloads": 26
  }
 }
