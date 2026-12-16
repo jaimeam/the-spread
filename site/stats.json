@@ -1,36 +1,42 @@
 {
- "updated": "2026-12-15T17:37Z",
- "asof": "2026-12-14",
+ "updated": "2026-12-16T17:37Z",
+ "asof": "2026-12-15",
  "window": [
-  "2026-12-08T00:00Z",
-  "2026-12-15T00:00Z"
+  "2026-12-09T00:00Z",
+  "2026-12-16T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 5,
- "downloads_7d": 45,
- "listeners_7d": 35,
+ "downloads_24h": 8,
+ "downloads_7d": 43,
+ "listeners_7d": 33,
  "countries_7d": {
-  "US": 32,
-  "GB": 5,
-  "CO": 4,
-  "JP": 1,
-  "MX": 1,
+  "US": 34,
+  "CO": 3,
+  "IN": 2,
   "TR": 1,
-  "IN": 1
+  "GB": 1,
+  "TW": 1,
+  "ZA": 1
  },
  "bots_7d": {},
  "episodes": [
   {
-   "date": "2026-12-15",
-   "title": "LNG to India cut by a third; Saudi pipeline strike claimed | 15 Dec",
+   "date": "2026-12-16",
+   "title": "TTF breaks below \u20ac70; Russia bans LPG exports to April | 16 Dec",
    "downloads_24h": 0,
    "downloads_7d": 0
   },
   {
-   "date": "2026-12-14",
-   "title": "Iran claims five mine hits; Oil sinks 7% to August low | 14 Dec",
+   "date": "2026-12-15",
+   "title": "LNG to India cut by a third; Saudi pipeline strike claimed | 15 Dec",
    "downloads_24h": 5,
    "downloads_7d": 5
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Iran claims five mine hits; Oil sinks 7% to August low | 14 Dec",
+   "downloads_24h": 1,
+   "downloads_7d": 6
   },
   {
    "date": "2026-12-11",
@@ -54,7 +60,7 @@
    "date": "2026-12-08",
    "title": "Qatar LNG fix slips to 2029; Tatneft joins fuel-sale caps | 8 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 5
+   "downloads_7d": 1
   },
   {
    "date": "2026-12-07",
@@ -66,7 +72,7 @@
    "date": "2026-12-04",
    "title": "Gulf exports hold above 80%; WTI arb to Europe reopens | 4 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 4
+   "downloads_7d": 1
   },
   {
    "date": "2026-12-03",
@@ -102,7 +108,7 @@
    "date": "2026-11-26",
    "title": "Drones downed over Ras Tanura; Record 75% of LR2s haul crude | 26 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-11-25",
@@ -150,19 +156,19 @@
    "date": "2026-11-16",
    "title": "IEA flags first war surplus; Two mine hits claimed | 16 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-13",
    "title": "Trump says US needs no deal; US distillates up 4.1m bbl | 13 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-12",
    "title": "Gulf products stuck at 35%; Orlen cancels Qatar LNG deal | 12 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-11",
@@ -221,8 +227,8 @@
   {
    "date": "2026-10-29",
    "title": "Qatar LNG halt to year-end; Diesel tanker for NY idles | 29 Oct",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-10-28",
@@ -270,7 +276,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 111,
-  "weekly_avg_downloads": 26
+  "monthly_downloads": 118,
+  "weekly_avg_downloads": 28
  }
 }
