@@ -1,21 +1,20 @@
 {
- "updated": "2026-12-18T17:37Z",
- "asof": "2026-12-17",
+ "updated": "2026-12-19T17:37Z",
+ "asof": "2026-12-18",
  "window": [
-  "2026-12-11T00:00Z",
-  "2026-12-18T00:00Z"
+  "2026-12-12T00:00Z",
+  "2026-12-19T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 12,
- "downloads_7d": 58,
- "listeners_7d": 47,
+ "downloads_24h": 23,
+ "downloads_7d": 74,
+ "listeners_7d": 54,
  "countries_7d": {
-  "US": 34,
-  "IN": 7,
-  "GB": 5,
-  "CO": 1,
+  "US": 44,
+  "IN": 8,
+  "GB": 6,
+  "ZA": 2,
   "TW": 1,
-  "ZA": 1,
   "CA": 1,
   "KW": 1,
   "BR": 1,
@@ -24,32 +23,36 @@
   "KZ": 1,
   "AU": 1,
   "ID": 1,
-  "TR": 1
+  "TR": 1,
+  "DE": 1,
+  "SA": 1,
+  "CO": 1,
+  "VN": 1
  },
  "bots_7d": {},
  "episodes": [
   {
    "date": "2026-12-18",
    "title": "Eight tankers hit in one day; Russian runs stuck at half | 18 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 6,
+   "downloads_7d": 6
   },
   {
    "date": "2026-12-17",
    "title": "Drones hit tanker off Basra; Tanker sinks off Djibouti | 17 Dec",
-   "downloads_24h": 1,
-   "downloads_7d": 1
+   "downloads_24h": 5,
+   "downloads_7d": 6
   },
   {
    "date": "2026-12-16",
    "title": "TTF breaks below \u20ac70; Russia bans LPG exports to April | 16 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_24h": 5,
+   "downloads_7d": 6
   },
   {
    "date": "2026-12-15",
    "title": "LNG to India cut by a third; Saudi pipeline strike claimed | 15 Dec",
-   "downloads_24h": 2,
+   "downloads_24h": 0,
    "downloads_7d": 12
   },
   {
@@ -61,14 +64,14 @@
   {
    "date": "2026-12-11",
    "title": "Owners shun Hormuz STS zones; Arab Light $8 under Dubai | 11 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 10
+   "downloads_24h": 1,
+   "downloads_7d": 5
   },
   {
    "date": "2026-12-10",
    "title": "US diesel stocks up 5.9m bbl; Houthi strike hits Riyadh | 10 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_24h": 2,
+   "downloads_7d": 3
   },
   {
    "date": "2026-12-09",
@@ -79,13 +82,13 @@
   {
    "date": "2026-12-08",
    "title": "Qatar LNG fix slips to 2029; Tatneft joins fuel-sale caps | 8 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-12-07",
    "title": "Tanker hit east of Fujairah; Curbs eyed on fuel to Russia | 7 Dec",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
@@ -97,8 +100,8 @@
   {
    "date": "2026-12-03",
    "title": "Projectile hits LNG carrier; Crude stocks rise 3.3m bbl | 3 Dec",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-12-02",
@@ -110,7 +113,7 @@
    "date": "2026-12-01",
    "title": "Baghdad weighs quitting OPEC; US sinks Iranian mine drone | 1 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-11-30",
@@ -133,7 +136,7 @@
   {
    "date": "2026-11-25",
    "title": "Four more ships hit in Hormuz; Iraq contests OPEC+ capacity | 25 Nov",
-   "downloads_24h": 3,
+   "downloads_24h": 0,
    "downloads_7d": 3
   },
   {
@@ -145,7 +148,7 @@
   {
    "date": "2026-11-23",
    "title": "Sour crude premium vanishes; Three tankers hit since Friday | 23 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -175,7 +178,7 @@
   {
    "date": "2026-11-16",
    "title": "IEA flags first war surplus; Two mine hits claimed | 16 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
@@ -205,7 +208,7 @@
   {
    "date": "2026-11-09",
    "title": "Iraq claims Hormuz lane deal; Sixth Russian refinery hit | 9 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -217,14 +220,14 @@
   {
    "date": "2026-11-05",
    "title": "Oil crashes 9% after midterms; Fire halts Visund gas output | 5 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-04",
    "title": "Dubai flips to contango; Diesel stays short to 2027 | 4 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-03",
@@ -253,13 +256,13 @@
   {
    "date": "2026-10-28",
    "title": "Ras Tanura fire contained; Russia swaps crude for diesel | 28 Oct",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
    "date": "2026-10-27",
    "title": "Houthis claim pipeline hits; India trims Russian crude | 27 Oct",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 2
   },
   {
@@ -296,7 +299,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 144,
-  "weekly_avg_downloads": 35
+  "monthly_downloads": 165,
+  "weekly_avg_downloads": 40
  }
 }
