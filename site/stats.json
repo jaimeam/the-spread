@@ -1,53 +1,57 @@
 {
- "updated": "2026-12-19T17:37Z",
- "asof": "2026-12-18",
+ "updated": "2026-12-20T17:37Z",
+ "asof": "2026-12-19",
  "window": [
-  "2026-12-12T00:00Z",
-  "2026-12-19T00:00Z"
+  "2026-12-13T00:00Z",
+  "2026-12-20T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 23,
- "downloads_7d": 74,
- "listeners_7d": 54,
+ "downloads_24h": 13,
+ "downloads_7d": 84,
+ "listeners_7d": 63,
  "countries_7d": {
-  "US": 44,
-  "IN": 8,
+  "US": 47,
+  "IN": 9,
   "GB": 6,
   "ZA": 2,
+  "BR": 2,
+  "TR": 2,
   "TW": 1,
   "CA": 1,
   "KW": 1,
-  "BR": 1,
   "PE": 1,
   "MX": 1,
   "KZ": 1,
   "AU": 1,
   "ID": 1,
-  "TR": 1,
   "DE": 1,
   "SA": 1,
   "CO": 1,
-  "VN": 1
+  "VN": 1,
+  "GR": 1,
+  "MA": 1,
+  "IE": 1,
+  "PT": 1
  },
  "bots_7d": {},
  "episodes": [
   {
    "date": "2026-12-18",
    "title": "Eight tankers hit in one day; Russian runs stuck at half | 18 Dec",
-   "downloads_24h": 6,
-   "downloads_7d": 6
+   "downloads_24h": 2,
+   "downloads_7d": 8
   },
   {
    "date": "2026-12-17",
    "title": "Drones hit tanker off Basra; Tanker sinks off Djibouti | 17 Dec",
-   "downloads_24h": 5,
-   "downloads_7d": 6
+   "downloads_24h": 1,
+   "downloads_7d": 7
   },
   {
    "date": "2026-12-16",
    "title": "TTF breaks below \u20ac70; Russia bans LPG exports to April | 16 Dec",
-   "downloads_24h": 5,
-   "downloads_7d": 6
+   "downloads_24h": 1,
+   "downloads_7d": 7
   },
   {
    "date": "2026-12-15",
@@ -64,13 +68,13 @@
   {
    "date": "2026-12-11",
    "title": "Owners shun Hormuz STS zones; Arab Light $8 under Dubai | 11 Dec",
-   "downloads_24h": 1,
-   "downloads_7d": 5
+   "downloads_24h": 0,
+   "downloads_7d": 4
   },
   {
    "date": "2026-12-10",
    "title": "US diesel stocks up 5.9m bbl; Houthi strike hits Riyadh | 10 Dec",
-   "downloads_24h": 2,
+   "downloads_24h": 0,
    "downloads_7d": 3
   },
   {
@@ -82,7 +86,7 @@
   {
    "date": "2026-12-08",
    "title": "Qatar LNG fix slips to 2029; Tatneft joins fuel-sale caps | 8 Dec",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -100,7 +104,7 @@
   {
    "date": "2026-12-03",
    "title": "Projectile hits LNG carrier; Crude stocks rise 3.3m bbl | 3 Dec",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -143,13 +147,13 @@
    "date": "2026-11-24",
    "title": "Libya loses 350,000 b/d; Cold forecast lifts TTF 8.6% | 24 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-11-23",
    "title": "Sour crude premium vanishes; Three tankers hit since Friday | 23 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_24h": 2,
+   "downloads_7d": 3
   },
   {
    "date": "2026-11-20",
@@ -172,8 +176,8 @@
   {
    "date": "2026-11-17",
    "title": "UKMTO logs two Hormuz attacks; Houthis close in on Aden | 17 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 2,
+   "downloads_7d": 2
   },
   {
    "date": "2026-11-16",
@@ -185,7 +189,7 @@
    "date": "2026-11-13",
    "title": "Trump says US needs no deal; US distillates up 4.1m bbl | 13 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-12",
@@ -220,13 +224,13 @@
   {
    "date": "2026-11-05",
    "title": "Oil crashes 9% after midterms; Fire halts Visund gas output | 5 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
    "date": "2026-11-04",
    "title": "Dubai flips to contango; Diesel stays short to 2027 | 4 Nov",
-   "downloads_24h": 1,
+   "downloads_24h": 0,
    "downloads_7d": 1
   },
   {
@@ -268,8 +272,8 @@
   {
    "date": "2026-10-26",
    "title": "$116 Brent despite Gulf flows; Freight walls off US crude | 26 Oct",
-   "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_24h": 2,
+   "downloads_7d": 3
   },
   {
    "date": "2026-10-23",
@@ -286,8 +290,8 @@
   {
    "date": "2026-10-21",
    "title": "Hormuz: engine-room hits and $1m-a-day VLCCs | 21 Oct",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 3,
+   "downloads_7d": 3
   },
   {
    "date": "2026-10-20",
@@ -299,7 +303,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 165,
-  "weekly_avg_downloads": 40
+  "monthly_downloads": 176,
+  "weekly_avg_downloads": 43
  }
 }
