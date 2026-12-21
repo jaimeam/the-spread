@@ -852,6 +852,18 @@
     "TR": 1,
     "US": 6
    }
+  },
+  "2026-12-20": {
+   "downloads": 1,
+   "episodes": {
+    "2026-12-18": 1
+   },
+   "apps": {
+    "Alexa-enabled device": 1
+   },
+   "countries": {
+    "CA": 1
+   }
   }
  }
 }
