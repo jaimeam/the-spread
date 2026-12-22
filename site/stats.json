@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T17:37Z",
- "asof": "2026-12-20",
+ "updated": "2026-12-22T17:37Z",
+ "asof": "2026-12-21",
  "window": [
-  "2026-12-14T00:00Z",
-  "2026-12-21T00:00Z"
+  "2026-12-15T00:00Z",
+  "2026-12-22T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 1,
+ "downloads_24h": 5,
  "downloads_7d": 83,
- "listeners_7d": 62,
+ "listeners_7d": 61,
  "countries_7d": {
-  "US": 45,
-  "IN": 9,
-  "GB": 6,
+  "US": 44,
+  "IN": 8,
+  "GB": 7,
+  "CA": 3,
   "ZA": 2,
-  "CA": 2,
   "BR": 2,
   "TR": 2,
   "TW": 1,
@@ -36,16 +36,22 @@
  "bots_7d": {},
  "episodes": [
   {
-   "date": "2026-12-21",
-   "title": "Two tankers hit in Basra STS; Saudi ports face Houthi threat | 21 Dec",
+   "date": "2026-12-22",
+   "title": "23-year low for Russian crude; Jazan port hit, one killed | 22 Dec",
    "downloads_24h": 0,
    "downloads_7d": 0
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Two tankers hit in Basra STS; Saudi ports face Houthi threat | 21 Dec",
+   "downloads_24h": 4,
+   "downloads_7d": 4
   },
   {
    "date": "2026-12-18",
    "title": "Eight tankers hit in one day; Russian runs stuck at half | 18 Dec",
    "downloads_24h": 1,
-   "downloads_7d": 9
+   "downloads_7d": 10
   },
   {
    "date": "2026-12-17",
@@ -69,7 +75,7 @@
    "date": "2026-12-14",
    "title": "Iran claims five mine hits; Oil sinks 7% to August low | 14 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 10
+   "downloads_7d": 5
   },
   {
    "date": "2026-12-11",
@@ -309,7 +315,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 174,
-  "weekly_avg_downloads": 43
+  "monthly_downloads": 178,
+  "weekly_avg_downloads": 44
  }
 }

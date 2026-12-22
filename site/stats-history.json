@@ -864,6 +864,23 @@
    "countries": {
     "CA": 1
    }
+  },
+  "2026-12-21": {
+   "downloads": 5,
+   "episodes": {
+    "2026-12-18": 1,
+    "2026-12-21": 4
+   },
+   "apps": {
+    "Alexa-enabled device": 1,
+    "Apple Podcasts": 3,
+    "Castbox": 1
+   },
+   "countries": {
+    "CA": 1,
+    "GB": 1,
+    "US": 3
+   }
   }
  }
 }
