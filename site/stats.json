@@ -1,23 +1,21 @@
 {
- "updated": "2026-12-22T17:37Z",
- "asof": "2026-12-21",
+ "updated": "2026-12-23T17:37Z",
+ "asof": "2026-12-22",
  "window": [
-  "2026-12-15T00:00Z",
-  "2026-12-22T00:00Z"
+  "2026-12-16T00:00Z",
+  "2026-12-23T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 5,
- "downloads_7d": 83,
- "listeners_7d": 61,
+ "downloads_24h": 13,
+ "downloads_7d": 88,
+ "listeners_7d": 62,
  "countries_7d": {
-  "US": 44,
+  "US": 48,
   "IN": 8,
-  "GB": 7,
-  "CA": 3,
-  "ZA": 2,
-  "BR": 2,
+  "GB": 8,
+  "CA": 4,
+  "BR": 3,
   "TR": 2,
-  "TW": 1,
   "KW": 1,
   "PE": 1,
   "MX": 1,
@@ -28,6 +26,7 @@
   "SA": 1,
   "CO": 1,
   "VN": 1,
+  "ZA": 1,
   "GR": 1,
   "MA": 1,
   "IE": 1,
@@ -36,22 +35,28 @@
  "bots_7d": {},
  "episodes": [
   {
-   "date": "2026-12-22",
-   "title": "23-year low for Russian crude; Jazan port hit, one killed | 22 Dec",
+   "date": "2026-12-23",
+   "title": "Brent tops $94 as ships burn; Norway crude down 9% y/y | 23 Dec",
    "downloads_24h": 0,
    "downloads_7d": 0
   },
   {
+   "date": "2026-12-22",
+   "title": "23-year low for Russian crude; Jazan port hit, one killed | 22 Dec",
+   "downloads_24h": 7,
+   "downloads_7d": 7
+  },
+  {
    "date": "2026-12-21",
    "title": "Two tankers hit in Basra STS; Saudi ports face Houthi threat | 21 Dec",
-   "downloads_24h": 4,
-   "downloads_7d": 4
+   "downloads_24h": 3,
+   "downloads_7d": 7
   },
   {
    "date": "2026-12-18",
    "title": "Eight tankers hit in one day; Russian runs stuck at half | 18 Dec",
    "downloads_24h": 1,
-   "downloads_7d": 10
+   "downloads_7d": 11
   },
   {
    "date": "2026-12-17",
@@ -69,13 +74,13 @@
    "date": "2026-12-15",
    "title": "LNG to India cut by a third; Saudi pipeline strike claimed | 15 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 12
+   "downloads_7d": 7
   },
   {
    "date": "2026-12-14",
    "title": "Iran claims five mine hits; Oil sinks 7% to August low | 14 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 5
+   "downloads_7d": 4
   },
   {
    "date": "2026-12-11",
@@ -182,8 +187,8 @@
   {
    "date": "2026-11-18",
    "title": "Moscow's crude loadings jump; Jets strike Iran's Qeshm Island | 18 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-17",
@@ -207,7 +212,7 @@
    "date": "2026-11-12",
    "title": "Gulf products stuck at 35%; Orlen cancels Qatar LNG deal | 12 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-11-11",
@@ -230,8 +235,8 @@
   {
    "date": "2026-11-06",
    "title": "Crude rebounds 4% after rout; Iran exempts China and India | 6 Nov",
-   "downloads_24h": 0,
-   "downloads_7d": 0
+   "downloads_24h": 1,
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-05",
@@ -267,7 +272,7 @@
    "date": "2026-10-29",
    "title": "Qatar LNG halt to year-end; Diesel tanker for NY idles | 29 Oct",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-10-28",
@@ -315,7 +320,7 @@
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 178,
-  "weekly_avg_downloads": 44
+  "monthly_downloads": 191,
+  "weekly_avg_downloads": 46
  }
 }
