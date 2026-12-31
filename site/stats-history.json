@@ -1100,6 +1100,27 @@
     "GB": 1,
     "US": 10
    }
+  },
+  "2026-12-30": {
+   "downloads": 13,
+   "episodes": {
+    "2026-12-28": 1,
+    "2026-12-29": 3,
+    "2026-12-30": 9
+   },
+   "apps": {
+    "Apple Podcasts": 10,
+    "Castbox": 1,
+    "Web browser": 1,
+    "choir-podcast-worker/1": 1
+   },
+   "countries": {
+    "BO": 1,
+    "CO": 1,
+    "GB": 1,
+    "JP": 1,
+    "US": 9
+   }
   }
  }
 }
