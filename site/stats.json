@@ -1,29 +1,23 @@
 {
- "updated": "2026-12-31T17:37Z",
- "asof": "2026-12-30",
+ "updated": "2027-01-01T17:37Z",
+ "asof": "2026-12-31",
  "window": [
-  "2026-12-24T00:00Z",
-  "2026-12-31T00:00Z"
+  "2026-12-25T00:00Z",
+  "2027-01-01T00:00Z"
  ],
  "op3_from": "2026-10-20",
- "downloads_24h": 13,
- "downloads_7d": 125,
- "listeners_7d": 93,
+ "downloads_24h": 11,
+ "downloads_7d": 118,
+ "listeners_7d": 85,
  "countries_7d": {
-  "US": 47,
-  "JP": 45,
+  "JP": 46,
+  "US": 43,
   "ZW": 7,
   "GB": 5,
   "DE": 4,
-  "BO": 3,
-  "CO": 3,
+  "BO": 4,
+  "CO": 4,
   "BR": 2,
-  "AE": 1,
-  "ZA": 1,
-  "VN": 1,
-  "NL": 1,
-  "VE": 1,
-  "PH": 1,
   "IN": 1,
   "BD": 1,
   "AR": 1
@@ -31,28 +25,34 @@
  "bots_7d": {},
  "episodes": [
   {
-   "date": "2026-12-31",
-   "title": "Houthis warn 7 Saudi ports; Qatar LNG outage runs to May | 31 Dec",
+   "date": "2027-01-01",
+   "title": "Strike talk lifts crude 5.6%; LNG transfer set off Morocco | 1 Jan",
    "downloads_24h": 0,
    "downloads_7d": 0
   },
   {
+   "date": "2026-12-31",
+   "title": "Houthis warn 7 Saudi ports; Qatar LNG outage runs to May | 31 Dec",
+   "downloads_24h": 8,
+   "downloads_7d": 8
+  },
+  {
    "date": "2026-12-30",
    "title": "Bu Samra hit in Hormuz; API sees 8.5m bbl crude build | 30 Dec",
-   "downloads_24h": 9,
-   "downloads_7d": 9
+   "downloads_24h": 2,
+   "downloads_7d": 11
   },
   {
    "date": "2026-12-29",
    "title": "Mine drone downed in Hormuz; SPR lowest since 1982 | 29 Dec",
-   "downloads_24h": 3,
+   "downloads_24h": 0,
    "downloads_7d": 12
   },
   {
    "date": "2026-12-28",
    "title": "Gulf incidents top 250; Russian LNG races EU ban | 28 Dec",
    "downloads_24h": 1,
-   "downloads_7d": 12
+   "downloads_7d": 13
   },
   {
    "date": "2026-12-25",
@@ -64,19 +64,19 @@
    "date": "2026-12-24",
    "title": "Oil sheds 3% on Iran signal; Gas tops \u20ac70 on LNG strikes | 24 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 11
+   "downloads_7d": 4
   },
   {
    "date": "2026-12-23",
    "title": "Brent tops $94 as ships burn; Norway crude down 9% y/y | 23 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 4
+   "downloads_7d": 2
   },
   {
    "date": "2026-12-22",
    "title": "23-year low for Russian crude; Jazan port hit, one killed | 22 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 3
+   "downloads_7d": 2
   },
   {
    "date": "2026-12-21",
@@ -148,7 +148,7 @@
    "date": "2026-12-04",
    "title": "Gulf exports hold above 80%; WTI arb to Europe reopens | 4 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-12-03",
@@ -166,7 +166,7 @@
    "date": "2026-12-01",
    "title": "Baghdad weighs quitting OPEC; US sinks Iranian mine drone | 1 Dec",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-30",
@@ -178,7 +178,7 @@
    "date": "2026-11-27",
    "title": "Houthis strike Jeddah, Jazan; US group signs for Lukoil abroad | 27 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-11-26",
@@ -214,7 +214,7 @@
    "date": "2026-11-19",
    "title": "CENTCOM widens Iran blockade; Crude falls 3% despite attacks | 19 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-11-18",
@@ -292,13 +292,13 @@
    "date": "2026-11-02",
    "title": "Pakistan LNG ship attacked; EU gas tops \u20ac101/MWh | 2 Nov",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-10-30",
    "title": "Europe to release 42m bbl; Tanker sinking off Oman after projectile strike | 30 Oct",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   },
   {
    "date": "2026-10-29",
@@ -328,7 +328,7 @@
    "date": "2026-10-23",
    "title": "Oil jumps 4% on Saudi attacks; Iran claims seven ships hit | 23 Oct",
    "downloads_24h": 0,
-   "downloads_7d": 1
+   "downloads_7d": 0
   },
   {
    "date": "2026-10-22",
@@ -346,13 +346,13 @@
    "date": "2026-10-20",
    "title": "Iran's terminals idle as Iraq nears pre-war exports | 20 Oct",
    "downloads_24h": 0,
-   "downloads_7d": 2
+   "downloads_7d": 1
   }
  ],
  "op3_show": {
   "uuid": "4353d64c48f749c2b27d9ed74084b6ba",
   "page": "https://op3.dev/show/4353d64c48f749c2b27d9ed74084b6ba",
-  "monthly_downloads": 298,
-  "weekly_avg_downloads": 73
+  "monthly_downloads": 308,
+  "weekly_avg_downloads": 75
  }
 }
